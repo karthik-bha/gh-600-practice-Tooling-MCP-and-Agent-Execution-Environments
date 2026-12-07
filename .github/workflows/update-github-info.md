@@ -10,6 +10,7 @@ permissions:
   contents: read
   pull-requests: read
 strict: true
+model: gpt-5.6-luna-free-auto
 engine:
   id: copilot
   copilot-sdk: true
